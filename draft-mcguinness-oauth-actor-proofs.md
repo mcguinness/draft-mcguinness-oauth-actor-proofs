@@ -19,8 +19,8 @@ venue:
   type: "Working Group"
   mail: "oauth@ietf.org"
   arch: "https://mailarchive.ietf.org/arch/browse/oauth/"
-  github: "mcguinness/draft-mcguinness-oauth-actor-profile"
-  latest: "https://mcguinness.github.io/draft-mcguinness-oauth-actor-profile/draft-mcguinness-oauth-actor-proofs.html"
+  github: "mcguinness/draft-mcguinness-oauth-actor-proofs"
+  latest: "https://mcguinness.github.io/draft-mcguinness-oauth-actor-proofs/draft-mcguinness-oauth-actor-proofs.html"
 
 author:
  -
